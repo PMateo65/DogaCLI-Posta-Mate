@@ -1,0 +1,16 @@
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\bin\Debug\net10.0\DogaCLI.exe
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\bin\Debug\net10.0\DogaCLI.deps.json
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\bin\Debug\net10.0\DogaCLI.runtimeconfig.json
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\bin\Debug\net10.0\DogaCLI.runtimeconfig.dev.json
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\bin\Debug\net10.0\DogaCLI.dll
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\bin\Debug\net10.0\DogaCLI.pdb
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.AssemblyInfoInputs.cache
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.AssemblyInfo.cs
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.csproj.CoreCompileInputs.cache
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.dll
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\refint\DogaCLI.dll
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.pdb
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.genruntimeconfig.cache
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\ref\DogaCLI.dll
+C:\Users\posta.mate\source\repos\DogaCLI\DogaCLI\obj\Debug\net10.0\DogaCLI.csproj.Up2Date
